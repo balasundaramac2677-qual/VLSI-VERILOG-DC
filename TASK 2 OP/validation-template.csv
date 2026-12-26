@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (reset,enable,a,b = 0111)",1,1,PASS,simulation_log.png (V1)
+T02,"Missing or empty input (input_a unknown, 01x1)",x,x,PASS,simulation_log.png (V2)
+T03,"Constraint violation (reset and enable both 1, 1111)",0,0,PASS,simulation_log.png (V3)
